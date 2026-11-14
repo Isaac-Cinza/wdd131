@@ -1,0 +1,28 @@
+@media screen and (min-width: 640px) {
+    header {
+        flex-wrap: nowrap;
+    }
+
+    #menu {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        border-radius: 6px;
+    }
+
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        padding: 0.8rem 1rem;
+        border-radius: 8px;
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    main {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
