@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- HTML 1: standard document and head elements -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WDD 131-Mbujimayi Place Page-Isaac Cinza</title>
+    <meta name="description"
+        content="WDD 131 – Mbujimayi, DR Congo – A place page with key facts and static weather by Isaac Mwembia Cinza.">
+    <meta name="author" content="Isaac Cinza">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <!-- HTML 2: link the CSS file -->
+    <link rel="stylesheet" href="styles/place.css">
+    <!-- HTML 3: JavaScript file with defer -->
+    <script src="scripts/place.js" defer></script>
+</head>
+
+<body>
+    <!-- HTML 4: structure that matches the wireframe -->
+    <header>
+        <h1>Mbujimayi, DR Congo</h1>
+    </header>
+
+    <main>
+        <!-- HTML 5: hero image with srcset-style swapping (picture + source) -->
+        <picture>
+            <source media="(min-width: 768px)" srcset="images/mbujimayi-large.webp">
+            <img src="images/mbujimayi-small.webp" alt="Mbujimayi, the diamond capital of DR Congo" width="640"
+                height="640">
+        </picture>
+        <section class="card data">
+            <h2>Data</h2>
+            <dl>
+                <dt>Country:</dt>
+                <dd>DR Congo</dd>
+                <dt>Province:</dt>
+                <dd>Kasaï-Oriental</dd>
+                <dt>Known for:</dt>
+                <dd>Diamond mining</dd>
+                <dt>Languages:</dt>
+                <dd>French, Tshiluba</dd>
+                <dt>Currency:</dt>
+                <dd>Congolese franc</dd>
+                <dt>Calling Code:</dt>
+                <dd>+243</dd>
+            </dl>
+        </section>
+
+        <section class="card weather">
+            <h2>Weather</h2>
+            <img src="images/weather.svg" alt="Partly cloudy" width="64" height="64">
+            <dl>
+                <dt>Temperature:</dt>
+                <dd>10 °C</dd>
+                <dt>Conditions:</dt>
+                <dd>Partly Cloudy</dd>
+                <dt>Wind:</dt>
+                <dd>5 km/h</dd>
+                <dt>Wind Chill:</dt>
+                <dd id="windchill"></dd>
+            </dl>
+        </section>
+    </main>
+
+    <!-- Footer: same as before, filled by JavaScript -->
+    <footer>
+        <p>&copy;<span id="currentyear"></span> Isaac Mwembia Cinza | DR Congo</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>

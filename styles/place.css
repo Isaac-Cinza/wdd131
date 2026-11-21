@@ -1,0 +1,136 @@
+/* CSS 3.3: global CSS variables (flag of DR Congo: blue, red, yellow) */
+:root {
+    --blue: #005f9e;
+    --red: #ce1021;
+    --yellow: #f7d618;
+    --text: #1a1a1a;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--white);
+}
+
+header {
+    background-color: var(--blue);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem;
+    border-bottom: 8px solid var(--yellow);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+main img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.card {
+    margin: 1rem;
+    padding: 1rem;
+    background-color: var(--white);
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.card h2 {
+    margin: -1rem -1rem 1rem;
+    padding: 0.6rem;
+    background-color: var(--red);
+    color: var(--white);
+    border-radius: 8px 8px 0 0;
+    font-size: 1.4rem;
+}
+
+dl {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    gap: 0.4rem 1rem;
+    margin: 0;
+    text-align: left;
+}
+
+dt {
+    font-weight: 700;
+    text-align: right;
+}
+
+dd {
+    margin: 0;
+}
+
+/* Mobile weather icon (SVG) */
+.weather img {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 1rem;
+}
+
+footer {
+    background-color: var(--blue);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem;
+    border-top: 8px solid var(--yellow);
+}
+
+footer p {
+    margin: 0;
+}
+
+/* CSS 3.2: media query for the wider view (cards on top of the hero image) */
+@media screen and (min-width: 768px) {
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    main {
+        position: relative;
+    }
+
+    main picture img {
+        height: 480px;
+        object-fit: cover;
+    }
+
+    .card {
+        position: absolute;
+        width: 280px;
+        margin: 0;
+    }
+
+    .data {
+        top: 1.5rem;
+        left: 1.5rem;
+    }
+
+    .weather {
+        bottom: 1.5rem;
+        right: 1.5rem;
+    }
+
+    /* The SVG is for the mobile view only */
+    .weather img {
+        display: none;
+    }
+
+    /* CSS 3.4: pseudo-element emoticon after the "Weather" heading (wider view only) */
+    .weather h2::after {
+        content: " ⛅";
+    }
+}
