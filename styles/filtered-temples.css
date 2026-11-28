@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.6;
+}
+
+/* Header: title on the left, hamburger button on the right */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1d4f79;
+    padding: 0.5rem 1rem;
+}
+
+.site-title {
+    margin: 0;
+    color: #fff;
+    font-family: "Great Vibes", "Segoe Script", cursive;
+    font-size: 2rem;
+}
+
+/* Hamburger button */
+#menu {
+    background-color: #1d4f79;
+    color: #fff;
+    border: none;
+    font-size: 2rem;
+    line-height: 1;
+    padding: 0.25rem 0.75rem;
+    cursor: pointer;
+}
+
+#menu::before {
+    content: "☰";
+}
+
+#menu.open::before {
+    content: "✖";
+}
+
+/* Navigation: hidden on mobile until the "open" class is added */
+nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+}
+
+nav.open {
+    display: flex;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a.active {
+    background-color: #262527;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #e9f5ff;
+    color: #c4002f;
+}
+
+/* Main: limited width, centered */
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+main h1 {
+    text-align: center;
+    margin: 0.5rem 0 1.5rem;
+}
+
+/* Temple cards: one column on mobile */
+#temples {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.card h2 {
+    margin: 0;
+    padding: 0.6rem 1rem;
+    background-color: #d3e4eb;
+    color: #000;
+    font-size: 1.2rem;
+}
+
+.card p {
+    margin: 0;
+    padding: 0.3rem 1rem;
+}
+
+.card h2+p {
+    padding-top: 0.8rem;
+}
+
+.label {
+    font-weight: 700;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    margin-top: 0.8rem;
+}
+
+footer {
+    background-color: #1d4f79;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+#lastModified {
+    font-size: 0.8rem;
+}
