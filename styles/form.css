@@ -1,0 +1,208 @@
+:root {
+    --blue: #1d4f79;
+    --light: #e9f5ff;
+    --red: #c4002f;
+    --text: #1a1a1a;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--white);
+}
+
+header {
+    background-color: var(--blue);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+main {
+    max-width: 640px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+
+form,
+.confirmation {
+    padding: 1.25rem;
+    background-color: var(--light);
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.confirmation {
+    text-align: center;
+}
+
+.confirmation h2 {
+    margin-top: 0;
+    color: var(--blue);
+}
+
+a {
+    color: var(--blue);
+    font-weight: 700;
+}
+
+a:hover,
+a:focus {
+    color: var(--red);
+}
+
+.note {
+    margin-top: 0;
+}
+
+/* Visual clues */
+.required {
+    color: var(--red);
+    font-weight: 700;
+}
+
+.optional {
+    color: var(--blue);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Fields */
+.field,
+fieldset {
+    margin: 0 0 1.5rem;
+    padding: 0;
+    border: 0;
+}
+
+label,
+legend {
+    display: block;
+    margin-bottom: 0.4rem;
+    padding: 0;
+    font-weight: 700;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 0.7rem;
+    font: inherit;
+    color: var(--text);
+    background-color: var(--white);
+    border: 1px solid #888;
+    border-radius: 4px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Rating: stars above, radio below */
+.rating {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.rating div {
+    flex: 1;
+    text-align: center;
+}
+
+.rating label {
+    margin-bottom: 0.2rem;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.rating input {
+    width: 1.6rem;
+    height: 1.6rem;
+}
+
+/* Checkboxes */
+.checks div {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.4rem;
+}
+
+.checks label {
+    margin: 0;
+    font-weight: 400;
+}
+
+.checks input {
+    width: 1.4rem;
+    height: 1.4rem;
+}
+
+/* Submit button */
+input[type="submit"] {
+    width: 100%;
+    padding: 0.8rem;
+    font: inherit;
+    font-weight: 700;
+    color: var(--white);
+    background-color: var(--blue);
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="submit"]:focus {
+    background-color: var(--red);
+}
+
+/* Text for screen readers only */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+footer {
+    padding: 1rem;
+    background-color: var(--blue);
+    color: var(--white);
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+#lastModified {
+    font-size: 0.8rem;
+}
+
+@media screen and (min-width: 700px) {
+    header h1 {
+        font-size: 2.4rem;
+    }
+
+    form,
+    .confirmation {
+        padding: 2rem;
+    }
+}
