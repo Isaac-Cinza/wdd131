@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 700" width="360" height="700" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">
+  <rect x="10" y="10" width="340" height="680" fill="#ffffff" stroke="#555555" stroke-width="2"/>
+  <rect x="10" y="10" width="340" height="60" fill="#eeeeee" stroke="#555555"/>
+  <rect x="20" y="22" width="70" height="36" fill="#ffffff" stroke="#555555"/>
+  <text x="55" y="45" fill="#222222">Logo</text>
+  <rect x="205" y="26" width="70" height="28" fill="#ffffff" stroke="#555555"/>
+  <text x="240" y="45" fill="#222222">FR | EN</text>
+  <rect x="286" y="26" width="54" height="28" fill="#ffffff" stroke="#555555"/>
+  <text x="313" y="45" fill="#222222">Menu</text>
+  <rect x="10" y="70" width="340" height="190" fill="#dddddd" stroke="#555555"/>
+  <text x="180" y="130" fill="#222222" font-size="18" font-weight="bold">Headline</text>
+  <text x="180" y="158" fill="#222222">Short text about the services</text>
+  <rect x="105" y="190" width="150" height="40" fill="#ffffff" stroke="#555555"/>
+  <text x="180" y="215" fill="#222222">Request help</text>
+  <text x="180" y="290" fill="#222222" font-size="18" font-weight="bold">Services</text>
+  <rect x="25" y="305" width="310" height="70" fill="#ffffff" stroke="#555555"/>
+  <text x="180" y="345" fill="#222222">Service card 1</text>
+  <rect x="25" y="385" width="310" height="70" fill="#ffffff" stroke="#555555"/>
+  <text x="180" y="425" fill="#222222">Service card 2</text>
+  <rect x="25" y="465" width="310" height="70" fill="#ffffff" stroke="#555555"/>
+  <text x="180" y="505" fill="#222222">Service card 3</text>
+  <rect x="25" y="550" width="310" height="50" fill="#ffffff" stroke="#555555"/>
+  <text x="180" y="580" fill="#222222">Tips and FAQ teaser</text>
+  <rect x="10" y="610" width="340" height="40" fill="#dddddd" stroke="#555555"/>
+  <text x="180" y="635" fill="#222222">Contact call to action</text>
+  <rect x="10" y="650" width="340" height="40" fill="#eeeeee" stroke="#555555"/>
+  <text x="180" y="675" fill="#222222">Footer: name, location, last modified</text>
+</svg>
