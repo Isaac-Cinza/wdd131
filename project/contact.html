@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | CINZA Research Hub</title>
+    <meta name="description" content="Send a request to CINZA Research Hub.">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css" media="(min-width: 700px)">
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="CINZA Research Hub logo" width="48" height="48">
+            <span>CINZA Research Hub</span>
+        </a>
+        <button id="menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">&#9776;</button>
+        <nav id="site-nav" aria-label="Main navigation">
+            <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html" class="active" aria-current="page">Contact</a></li><li><a href="references.html">References</a></li></ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>Request support</h1>
+            <p>Fill in the form. On the next page you can send your request by WhatsApp or e-mail.</p>
+            <form action="confirmation.html" method="get">
+                <fieldset>
+                    <legend>About you</legend>
+                    <label for="full-name">Full name</label>
+                    <input type="text" id="full-name" name="full-name" autocomplete="name" required>
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                    <label for="role">You are a</label>
+                    <select id="role" name="role" required>
+                        <option value="" selected disabled>Choose...</option>
+                        <option value="Student">Student</option>
+                        <option value="Researcher">Researcher</option>
+                        <option value="Professional">Professional</option>
+                        <option value="Organisation">Organisation</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend>Services needed</legend>
+                    <p id="choice-note"></p>
+                    <div id="service-choices"></div>
+                </fieldset>
+                <fieldset>
+                    <legend>Your project</legend>
+                    <label for="deadline">Deadline</label>
+                    <input type="date" id="deadline" name="deadline">
+                    <label for="message">Describe your project</label>
+                    <textarea id="message" name="message" rows="5" minlength="10" required></textarea>
+                </fieldset>
+                <button type="submit" class="button">Prepare my request</button>
+            </form>
+            <p>You can also write directly: <a href="mailto:isaaccinza730@gmail.com">isaaccinza730@gmail.com</a> &middot; <a href="https://wa.me/243808464837">WhatsApp +243 808 464 837</a> &middot; <a href="https://linkedin.com/in/isaac-cinza1">LinkedIn</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> CINZA Research Hub &middot; Mbujimayi, DR Congo</p>
+        <p id="lastModified"></p>
+    </footer>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/data.js"></script>
+    <script src="scripts/contact.js"></script>
+</body>
+</html>

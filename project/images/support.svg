@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" role="img" aria-labelledby="t"><title id="t">Open book and a magnifying glass</title>
+<rect width="240" height="140" rx="10" fill="#e9f5ff"/>
+<path d="M30 40q45-14 90 8v70q-45-22-90-8z" fill="#ffffff" stroke="#1d4f79" stroke-width="4" stroke-linejoin="round"/>
+<path d="M120 48q45-22 90-8v70q-45-14-90 8z" fill="#ffffff" stroke="#1d4f79" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="150" cy="70" r="26" fill="#e9f5ff" stroke="#c4002f" stroke-width="6"/>
+<line x1="169" y1="89" x2="195" y2="115" stroke="#c4002f" stroke-width="8" stroke-linecap="round"/>
+</svg>

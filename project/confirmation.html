@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmation | CINZA Research Hub</title>
+    <meta name="description" content="Your request to CINZA Research Hub is ready to send.">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css" media="(min-width: 700px)">
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="CINZA Research Hub logo" width="48" height="48">
+            <span>CINZA Research Hub</span>
+        </a>
+        <button id="menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">&#9776;</button>
+        <nav id="site-nav" aria-label="Main navigation">
+            <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li><li><a href="references.html">References</a></li></ul>
+        </nav>
+    </header>
+    <main>
+        <section class="confirmation">
+            <h1 id="confirmation-title">Thank you!</h1>
+            <p id="confirmation-message"></p>
+            <p id="request-count"></p>
+            <p>
+                <a id="whatsapp-link" class="button" href="contact.html">Send by WhatsApp</a>
+                <a id="email-link" class="button secondary" href="contact.html">Send by e-mail</a>
+            </p>
+            <p><a href="index.html">Back to home</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> CINZA Research Hub &middot; Mbujimayi, DR Congo</p>
+        <p id="lastModified"></p>
+    </footer>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/data.js"></script>
+    <script src="scripts/confirmation.js"></script>
+</body>
+</html>

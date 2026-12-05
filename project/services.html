@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | CINZA Research Hub</title>
+    <meta name="description" content="Browse CINZA Research Hub services: methodology, data analysis, scientific writing and research support.">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css" media="(min-width: 700px)">
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="CINZA Research Hub logo" width="48" height="48">
+            <span>CINZA Research Hub</span>
+        </a>
+        <button id="menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">&#9776;</button>
+        <nav id="site-nav" aria-label="Main navigation">
+            <ul><li><a href="index.html">Home</a></li><li><a href="services.html" class="active" aria-current="page">Services</a></li><li><a href="contact.html">Contact</a></li><li><a href="references.html">References</a></li></ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>Our services</h1>
+            <p>Filter by category, then save the services you need. They will be pre-selected in the contact form.</p>
+            <div class="filters" role="group" aria-label="Filter services by category">
+                <button type="button" class="filter" data-category="all" aria-pressed="true">All</button>
+                <button type="button" class="filter" data-category="data" aria-pressed="false">Data and Statistics</button>
+                <button type="button" class="filter" data-category="collection" aria-pressed="false">Data Collection</button>
+                <button type="button" class="filter" data-category="writing" aria-pressed="false">Writing and Quality</button>
+                <button type="button" class="filter" data-category="support" aria-pressed="false">Research Support</button>
+            </div>
+            <p id="result-count" aria-live="polite"></p>
+            <div id="service-grid" class="grid"></div>
+            <p><a class="button" href="contact.html">Continue to the request form</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> CINZA Research Hub &middot; Mbujimayi, DR Congo</p>
+        <p id="lastModified"></p>
+    </footer>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/data.js"></script>
+    <script src="scripts/services.js"></script>
+</body>
+</html>

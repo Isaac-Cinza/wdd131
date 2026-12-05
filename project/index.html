@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | CINZA Research Hub</title>
+    <meta name="description" content="CINZA Research Hub supports students and researchers with methodology, data analysis and scientific writing.">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css" media="(min-width: 700px)">
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="CINZA Research Hub logo" width="48" height="48">
+            <span>CINZA Research Hub</span>
+        </a>
+        <button id="menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">&#9776;</button>
+        <nav id="site-nav" aria-label="Main navigation">
+            <ul><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li><li><a href="references.html">References</a></li></ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <img class="hero-image" src="images/hero.svg" alt="Illustration of charts, a document and a magnifying glass representing research and data analysis" width="800" height="360">
+            <h1>CINZA Research Hub</h1>
+            <p class="tagline">Analysis, rigor, success.</p>
+            <p>We support students and researchers with methodology, data analysis and scientific writing, so that your work is clear, accurate and ready to submit.</p>
+            <p><a class="button" href="services.html">Browse our services</a> <a class="button secondary" href="contact.html">Request support</a></p>
+        </section>
+        <section>
+            <h2>Why work with us</h2>
+            <div class="grid">
+                <article class="card"><h3>Rigorous methods</h3><p>Every study is built on a sound design, from the research question to the sampling plan.</p></article>
+                <article class="card"><h3>Clear results</h3><p>Your numbers are analysed carefully and explained in plain language.</p></article>
+                <article class="card"><h3>Reliable follow-up</h3><p>A simple 7-step process takes you from your first message to final delivery.</p></article>
+            </div>
+        </section>
+        <section>
+            <h2>How it works</h2>
+            <ol class="steps">
+                <li>Send us your request.</li>
+                <li>We discuss your needs and deadline.</li>
+                <li>You receive a clear proposal.</li>
+                <li>We confirm the plan together.</li>
+                <li>We carry out the work.</li>
+                <li>We review quality with you.</li>
+                <li>You receive your final delivery.</li>
+            </ol>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> CINZA Research Hub &middot; Mbujimayi, DR Congo</p>
+        <p id="lastModified"></p>
+    </footer>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

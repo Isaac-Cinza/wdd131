@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" role="img" aria-labelledby="t"><title id="t">Bar chart with a trend line</title>
+<rect width="240" height="140" rx="10" fill="#e9f5ff"/>
+<rect x="40" y="80" width="28" height="40" fill="#1d4f79"/><rect x="82" y="60" width="28" height="60" fill="#1d4f79"/><rect x="124" y="40" width="28" height="80" fill="#c4002f"/><rect x="166" y="65" width="28" height="55" fill="#1d4f79"/>
+<polyline points="45,70 95,48 140,28 185,50" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="30" y1="120" x2="210" y2="120" stroke="#1a1a1a" stroke-width="3"/>
+</svg>

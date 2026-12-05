@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-labelledby="t"><title id="t">Illustration of charts, a document and a magnifying glass</title>
+<rect width="800" height="360" rx="16" fill="#d3e4eb"/>
+<rect x="60" y="50" width="300" height="260" rx="12" fill="#ffffff"/>
+<rect x="90" y="80" width="140" height="14" rx="7" fill="#1d4f79"/>
+<rect x="90" y="108" width="240" height="8" rx="4" fill="#d3e4eb"/>
+<rect x="110" y="230" width="36" height="50" fill="#1d4f79"/>
+<rect x="160" y="190" width="36" height="90" fill="#1d4f79"/>
+<rect x="210" y="150" width="36" height="130" fill="#c4002f"/>
+<rect x="260" y="200" width="36" height="80" fill="#1d4f79"/>
+<line x1="90" y1="280" x2="330" y2="280" stroke="#1a1a1a" stroke-width="3"/>
+<rect x="420" y="70" width="200" height="240" rx="12" fill="#ffffff"/>
+<rect x="445" y="100" width="100" height="12" rx="6" fill="#1d4f79"/>
+<rect x="445" y="130" width="150" height="8" rx="4" fill="#d3e4eb"/>
+<rect x="445" y="150" width="150" height="8" rx="4" fill="#d3e4eb"/>
+<rect x="445" y="170" width="120" height="8" rx="4" fill="#d3e4eb"/>
+<rect x="445" y="190" width="150" height="8" rx="4" fill="#d3e4eb"/>
+<rect x="445" y="210" width="90" height="8" rx="4" fill="#d3e4eb"/>
+<circle cx="640" cy="230" r="62" fill="#e9f5ff" stroke="#1d4f79" stroke-width="12"/>
+<line x1="684" y1="274" x2="740" y2="330" stroke="#1d4f79" stroke-width="16" stroke-linecap="round"/>
+<polyline points="605,250 628,225 648,240 672,200" fill="none" stroke="#c4002f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

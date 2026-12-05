@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" role="img" aria-labelledby="t"><title id="t">Document and a pen</title>
+<rect width="240" height="140" rx="10" fill="#e9f5ff"/>
+<rect x="55" y="15" width="100" height="115" rx="8" fill="#ffffff" stroke="#1d4f79" stroke-width="4"/>
+<rect x="72" y="35" width="50" height="10" rx="5" fill="#1d4f79"/>
+<rect x="72" y="58" width="66" height="7" rx="3.5" fill="#d3e4eb"/><rect x="72" y="76" width="66" height="7" rx="3.5" fill="#d3e4eb"/><rect x="72" y="94" width="40" height="7" rx="3.5" fill="#d3e4eb"/>
+<polygon points="175,30 195,50 145,110 125,112 127,92" fill="#c4002f"/>
+<polygon points="125,112 127,92 135,100" fill="#1a1a1a"/>
+</svg>
